@@ -1,16 +1,62 @@
-# React + Vite
+# 📊 Inventory Intelligence Dashboard  
+### AI-Powered Inventory Analytics Platform | Tauri + Python + SQLite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An intelligent desktop application designed to transform operational inventory data into actionable business insights through analytics, forecasting, KPI monitoring, and anomaly detection.
 
-Currently, two official plugins are available:
+Built with **Tauri**, **Python**, and **SQLite**, this project combines software engineering and data analytics to provide organizations with a lightweight yet powerful solution for inventory visibility and decision support.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Inventory management often focuses only on storing records, but this project extends that concept by integrating a complete analytics layer capable of generating insights from historical inventory behavior.
 
-## Expanding the ESLint configuration
+The platform extracts and processes inventory data from local databases and applies analytical techniques to monitor performance, detect irregularities, identify trends, and support business decision-making.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The application was developed as a desktop solution optimized for performance, scalability, and usability.
+
+---
+
+ Key Features
+
+ Inventory tracking and monitoring  
+
+ Interactive analytics dashboard  
+
+ Forecasting and predictive insights  
+
+ Inventory anomaly detection  
+
+ KPI generation and business metrics  
+
+ Automated PDF and Excel reporting  
+
+ Consumption and movement analysis  
+
+ Lightweight desktop application powered by Tauri  
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React.js
+- JavaScript
+- HTML
+- CSS
+
+### Desktop Layer
+- Tauri
+
+### Analytics Engine
+- Python
+- Pandas
+- NumPy
+
+### Database
+- SQLite
+
+### Reporting & Visualization
+- Data Processing
+- KPI Monitoring
+- Business Analytics
